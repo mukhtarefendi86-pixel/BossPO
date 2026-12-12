@@ -18,7 +18,7 @@ jobs:
         run: |
           rm -rf android-src
           mkdir -p android-src
-          unzip -q BossPo_Source_GitHub_FRESH.zip -d android-src
+          unzip -q BossPo_Source_GitHub_R8_READY_v1.1.24_code17.zip -d android-src
           test -f android-src/github_source/app/build.gradle
 
       - name: Perbaiki BossPoFileProvider
